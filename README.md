@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hello my name is Kimminseo and lab2 👋
 
 <!--
 **minkim3718/minkim3718** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
